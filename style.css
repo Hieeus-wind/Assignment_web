@@ -1,0 +1,521 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    scroll-behavior: smooth;
+}
+
+#bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -100;
+    object-fit: fill;
+}
+
+/* --- HEADER NAVIGATION --- */
+header {
+    background-color: rgba(17, 17, 17, 0.85);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 66px;
+    padding: 0 20px;
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.35);
+    position: relative;
+    z-index: 100;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    height: 100%;
+}
+
+.nav-links li {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    color: #ccc;
+    font-size: 15px;
+    cursor: pointer;
+    transition: color 0.3s;
+    position: relative;
+}
+
+.nav-links li:hover,
+.nav-links li.active {
+    color: #fff;
+}
+
+.nav-links li.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #6cf;
+}
+
+/* Dropdown Menu (Tư liệu) */
+.dropdown-menu {
+    position: absolute;
+    top: 66px;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    list-style: none;
+    width: 150px;
+    display: none;
+    flex-direction: column;
+    padding: 10px 0;
+}
+
+.nav-links li:hover .dropdown-menu {
+    display: flex;
+}
+
+.dropdown-menu li {
+    height: 40px;
+    padding: 0 20px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.dropdown-menu li:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Right Actions */
+.header-actions {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.login-btn {
+    color: #ccc;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.login-btn:hover {
+    color: #fff;
+}
+
+.download-btn {
+    background-color: #ffd800;
+    color: #333;
+    border: none;
+    height: 100%;
+    padding: 0 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.download-btn:hover {
+    background-color: #ffea4d;
+}
+
+/* --- MAIN CONTENT (HERO) --- */
+main {
+    height: calc(100vh - 66px);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+/* Play Button Section */
+.play-section {
+    width: 356px;
+    height: 76px;
+    background: url('./image/download.png') no-repeat center center;
+    position: relative;
+}
+
+.play-button {
+    position: relative;
+    display: block;
+    margin: 14px auto 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 0;
+    background: #fff;
+    font-size: 0;
+    cursor: pointer;
+    outline: none;
+    transition: background-color 0.2s linear; 
+} 
+
+.play-button:hover {
+    background: transparent;
+}
+
+.play-button::before {
+    content: "";
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: 1;
+    width: 28px;
+    height: 28px;
+    transform: translate(-50%, -50%);
+    background: url('./image/Play.png') no-repeat;
+    background-position: center top;
+}
+.play-button:hover::before {
+    background: url('./image/Play.png') no-repeat;
+    background-position: center bottom;
+}
+.hero-text {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 500;
+    text-shadow: 0 0 10px rgba(114, 71, 21, .68), 0 0 10px rgba(114, 71, 21, .68);
+    margin-bottom: 30px;
+}
+
+/* --- BOTTOM DOWNLOAD AREA --- */
+.bottom-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+}
+
+.qr-code {
+    width: 100px;
+    height: 100px;
+    background-color: #fff;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.qr-code img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.platform-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.platform-row {
+    display: flex;
+    gap: 10px;
+}
+
+.platform-btn {
+    background-color: #111;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 5px;
+    padding: 8px 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 13px;
+}
+
+.platform-btn:hover {
+    background-color: #333;
+}
+
+.platform-btn i {
+    font-size: 20px;
+}
+
+.platform-btn .small-text {
+    font-size: 10px;
+    display: block;
+    color: #aaa;
+}
+
+.platform-btn .main-text {
+    font-weight: bold;
+    display: block;
+}
+
+/* 18+ Warning */
+.age-warning {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+    padding-left: 20px;
+    color: #fff;
+}
+
+.age-badge {
+    font-size: 32px;
+    font-weight: bold;
+    display: flex;
+    align-items: flex-start;
+}
+
+.age-badge span {
+    font-size: 16px;
+}
+
+.age-text {
+    font-size: 12px;
+    opacity: 0.8;
+    max-width: 120px;
+    line-height: 1.4;
+}
+
+/* Scroll Down Arrow */
+.scroll-down {
+    position: absolute;
+    bottom: 10px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 24px;
+    cursor: pointer;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(-10px);
+    }
+
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Floating Widget (Trang Chuyên Đề) */
+.floating-widget {
+    position: absolute;
+    top: 100px;
+    right: 20px;
+    width: 120px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.floating-widget img {
+    width: 100%;
+    filter: drop-shadow(0 0 10px rgba(0, 100, 255, 0.5));
+}
+
+.floating-widget .badge-text {
+    background-color: #1a4aa6;
+    color: white;
+    font-size: 11px;
+    padding: 5px;
+    border-radius: 15px;
+    margin-top: -20px;
+    position: relative;
+    z-index: 2;
+}
+
+/* --- TIN TỨC - NEWS --- */
+.news {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 910px;
+    background: url('./image/news_bg.29770c4.jpg');
+}
+
+/* --- PHẦN CÁC QUỐC GIA --- */
+.regions-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #000;
+}
+
+.region-card {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    /* Thiết lập viền mặc định (ẩn đi bằng cách cho màu trong suốt) */
+    transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* TẠO HIỆU ỨNG LỚP PHỦ TỐI CHO NỀN (MẶC ĐỊNH) */
+.region-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+    /* Sử dụng filter để làm tối và giảm độ bão hòa màu khi chưa hover */
+    filter: brightness(0.4) saturate(0.8);
+    transition: filter 0.5s ease, transform 0.6s ease;
+}
+
+/* Gán hình nền tương ứng */
+.bg-mondstadt {
+    background-image: url('./image/2020021114275255981.jpg');
+}
+
+.bg-liyue {
+    background-image: url('./image/2020052612372361982.jpg');
+}
+
+.bg-inazuma {
+    background-image: url('./image/2021072015230536749.jpg');
+}
+
+.bg-sumeru {
+    background-image: url('./image/b01e3edba8378a485bd2f8b2075e4e86_1690987846820777555.jpg');
+}
+
+.bg-fontaine {
+    background-image: url('./image/5e39ed0598e894158c4d42a7077c296d_7180151704542677986.png');
+}
+
+.bg-natlan {
+    background-image: url('./image/2c8b4d9e141fec8647521b0101072da9_4800141198704899250.jpg');
+}
+
+/* Chữ quốc gia ở giữa */
+.region-title {
+    position: relative;
+    z-index: 3;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+    transition: color 0.3s ease, transform 0.4s ease;
+}
+
+.region-title h2 {
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+/* PHẦN NHÂN VẬT (MẶC ĐỊNH SẼ ẨN) */
+.character-wrapper {
+    position: absolute;
+    right: 0%;
+    bottom: -20px;
+    height: 100%;
+    width: auto;
+    z-index: 2;
+
+    /* Ẩn hoàn toàn nhân vật lúc ban đầu */
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.9);
+    /* Nhỏ hơn kích thước thật một chút */
+
+    /* Tạo hiệu ứng mượt mà khi xuất hiện */
+    transition: opacity 0.5s ease, transform 0.5s ease, visibility 0.5s;
+}
+
+.char-img {
+    height: 110%;
+    width: auto;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   HIỆU ỨNG HOVER (KHI DI CHUỘT VÀO BOX)
+   ========================================= */
+
+/* 1. HIỆU ỨNG VIỀN PHÁT SÁNG */
+.region-card::before {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border: 2px solid transparent;
+    transition: border-color 0.4s ease, box-shadow 0.4s ease;
+    pointer-events: none;
+}
+
+.region-card:hover::before {
+    border-color: rgba(255, 255, 255, 0.8);
+    /* box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.2), 0 0 15px rgba(255, 255, 255, 0.1); */
+}
+
+/* 2. NỀN SÁNG LÊN VÀ PHÓNG TO NHẸ */
+.region-card:hover .region-bg {
+    filter: brightness(1) saturate(1);
+    /* Trả lại độ sáng 100% gốc của ảnh */
+    transform: scale(1.03);
+    /* Phóng to nhẹ nền phong cảnh */
+}
+
+/* 3. NHÂN VẬT XUẤT HIỆN & PHÓNG TO (SCALE) */
+.region-card:hover .character-wrapper {
+    opacity: 1;
+    visibility: visible;
+    /* Nhân vật trồi lên vị trí chuẩn (bottom: 0) và phóng to lên scale(1.05) */
+    transform: scale(1.05) translateY(-20px);
+}
+
+/* 4. CHỮ ĐỔI MÀU SÁNG HƠN */
+.region-card:hover .region-title {
+    color: #fff;
+    transform: scale(1.05);
+    /* Chữ hơi to ra một chút tạo điểm nhấn */
+}

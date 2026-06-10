@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genshin Impact - Trang Chủ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <video autoplay muted loop id="bg-video">
+        <source src="./video/bg.3e78e80.mp4" type="video/mp4">
+        Trình duyệt của bạn không hỗ trợ video nền.
+    </video>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="./image/logo_genshin.png" alt="logo">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li class="active">Trang Chủ</li>
+            <li>Tin Tức</li>
+            <li>Nhân Vật</li>
+            <li>Tư liệu <i class="fas fa-caret-down" style="margin-left: 5px;"></i>
+                <ul class="dropdown-menu">
+                    <li>Giới thiệu game</li>
+                    <li>Thế Giới</li>
+                    <li>Tạp Chí</li>
+                    <li>Truyện Tranh</li>
+                </ul>
+            </li>
+            <li>HoYoLAB</li>
+            <li>Trung Tâm Nạp</li>
+            <li>Mã Quà</li>
+        </ul>
+
+        <div class="header-actions">
+            <div class="login-btn">
+                Đăng Nhập <i class="fas fa-user-circle" style="font-size: 20px;"></i>
+            </div>
+            <button class="download-btn">Tải Game</button>
+        </div>
+    </header>
+
+    <div class="floating-widget">
+        <img src="https://via.placeholder.com/120x120/0044cc/ffffff?text=Diamond" alt="Trang Chuyên Đề">
+        <div class="badge-text">Trang Chuyên Đề<br>Thiên Tinh Kỳ Vực</div>
+    </div>
+
+    <main>
+        <div class="play-section">
+            <button class="play-button"></button>
+        </div>
+
+        <h2 class="hero-text">Chính thức ra mắt trên nhiều nền tảng, đến tải ngay</h2>
+
+        <div class="bottom-area">
+
+            <div class="qr-code">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://genshin.hoyoverse.com"
+                    alt="QR Code">
+            </div>
+
+            <div class="platform-grid">
+                <div class="platform-row">
+                    <button class="platform-btn">
+                        <i class="fab fa-playstation"></i>
+                        <div><span class="main-text">PS5</span></div>
+                    </button>
+                    <button class="platform-btn">
+                        <i class="fas fa-desktop"></i>
+                        <div>
+                            <span class="small-text">Tải Xuống PC</span>
+                            <span class="main-text">(HoYoPlay)</span>
+                        </div>
+                    </button>
+                    <button class="platform-btn">
+                        <i class="fab fa-xbox"></i>
+                        <div>
+                            <span class="small-text">XBOX</span>
+                            <span class="main-text">SERIES X|S</span>
+                        </div>
+                    </button>
+                    <button class="platform-btn">
+                        <i class="fab fa-google-play"></i>
+                        <div>
+                            <span class="small-text">PLAY ON PC</span>
+                            <span class="main-text">Google Play Games</span>
+                        </div>
+                    </button>
+                </div>
+                <div class="platform-row">
+                    <button class="platform-btn">
+                        <i class="fab fa-apple"></i>
+                        <div>
+                            <span class="small-text">Tải về trên</span>
+                            <span class="main-text">App Store</span>
+                        </div>
+                    </button>
+                    <button class="platform-btn">
+                        <i class="fab fa-google-play"></i>
+                        <div>
+                            <span class="small-text">TẢI TRÊN</span>
+                            <span class="main-text">Google Play</span>
+                        </div>
+                    </button>
+                    <button class="platform-btn">
+                        <i class="fas fa-gamepad"></i>
+                        <div><span class="main-text">EPIC STORE</span></div>
+                    </button>
+                </div>
+            </div>
+
+            <div class="age-warning">
+                <div class="age-badge">18<span>+</span></div>
+                <div class="age-text">Chơi game quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe</div>
+            </div>
+
+        </div>
+
+        <i class="fas fa-chevron-down scroll-down"></i>
+    </main>
+
+    <!-- TIN TỨC -->
+    <section class="news">
+        <h3>Tin Tức</h3>
+    </section>
+
+    <!-- KHU VỰC CÁC QUỐC GIA (REGION SECTION) -->
+    <section class="regions-container">
+
+        <!-- QUỐC GIA 1: MONDSTADT -->
+        <div class="region-card mondstadt">
+            <!-- Ảnh nền phong cảnh bên trái -->
+            <div class="region-bg bg-mondstadt"></div>
+            <!-- Tên quốc gia nằm chính giữa -->
+            <div class="region-title">
+                <span class="diamond-icon">◆</span>
+                <h2>Mondstadt</h2>
+                <span class="line-effect"></span>
+            </div>
+            <!-- Ảnh nhân vật bên phải  -->
+            <div class="character-wrapper">
+                <img src="./image/2021061518151058323.png" alt="Mondstadt Character" class="char-img">
+            </div>
+        </div>
+
+        <!-- QUỐC GIA 2: LIYUE -->
+        <div class="region-card liyue">
+            <div class="region-bg bg-liyue"></div>
+            <div class="region-title">
+                <span class="diamond-icon">◆</span>
+                <h2>Liyue</h2>
+                <span class="line-effect"></span>
+            </div>
+            <div class="character-wrapper">
+                <!-- Thay bằng ảnh nhân vật Liyue của bạn -->
+                <img src="./image/2021062410083822749.png" alt="Liyue Character" class="char-img">
+            </div>
+        </div>
+
+        <!-- QUỐC GIA 3: INAZUMA -->
+        <div class="region-card inazuma">
+            <div class="region-bg bg-inazuma"></div>
+            <div class="region-title">
+                <span class="diamond-icon">◆</span>
+                <h2>Inazuma</h2>
+                <span class="line-effect"></span>
+            </div>
+            <div class="character-wrapper">
+                <!-- Thay bằng ảnh nhân vật Inazuma của bạn -->
+                <img src="./image/2021071515201245150.png" alt="Inazuma Character" class="char-img">
+            </div>
+        </div>
+
+        <!-- QUỐC GIA 4: SUMERU -->
+        <div class="region-card inazuma">
+            <div class="region-bg bg-sumeru"></div>
+            <div class="region-title">
+                <span class="diamond-icon">◆</span>
+                <h2>Sumeru</h2>
+                <span class="line-effect"></span>
+            </div>
+            <div class="character-wrapper">
+                <!-- Thay bằng ảnh nhân vật Inazuma của bạn -->
+                <img src="./image/9ec9dfd134fa8701b8d25ed856303ea1_7812859693720124262.png" alt="Inazuma Character"
+                    class="char-img">
+            </div>
+        </div>
+
+        <!-- QUỐC GIA 5: FONTAINE -->
+        <div class="region-card inazuma">
+            <div class="region-bg bg-fontaine"></div>
+            <div class="region-title">
+                <span class="diamond-icon">◆</span>
+                <h2>Fontaine</h2>
+                <span class="line-effect"></span>
+            </div>
+            <div class="character-wrapper">
+                <img src="./image/826bcfa79f4c46c9c63b4c2bcd117f78_3323770839726071035.png" alt="Inazuma Character"
+                    class="char-img">
+            </div>
+        </div>
+
+        <!-- QUỐC GIA 5: NATLAN -->
+        <div class="region-card inazuma">
+            <div class="region-bg bg-natlan"></div>
+            <div class="region-title">
+                <span class="diamond-icon">◆</span>
+                <h2>Natlan</h2>
+                <span class="line-effect"></span>
+            </div>
+            <div class="character-wrapper">
+                <img src="./image/c5bf858c248410045b2d9410aeccb4a8_4589789961899574460.png" alt="Inazuma Character"
+                    class="char-img">
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
