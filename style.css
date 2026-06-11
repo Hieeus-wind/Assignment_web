@@ -35,8 +35,10 @@ header {
     height: 66px;
     padding: 0 20px;
     box-shadow: 0 3px 7px rgba(0, 0, 0, 0.35);
-    position: relative;
+    position: fixed;
+    width: 100%;
     z-index: 100;
+
 }
 
 .logo {
@@ -49,13 +51,18 @@ header {
     cursor: pointer;
 }
 
+/* =========================
+   NAVIGATION
+========================= */
+
 .nav-links {
     display: flex;
     list-style: none;
     height: 100%;
 }
 
-.nav-links li {
+.nav-links > li {
+    position: relative;
     height: 100%;
     display: flex;
     align-items: center;
@@ -63,53 +70,106 @@ header {
     color: #ccc;
     font-size: 15px;
     cursor: pointer;
-    transition: color 0.3s;
-    position: relative;
+
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
 }
 
-.nav-links li:hover,
-.nav-links li.active {
+/* Link trong menu chính */
+.nav-links > li > a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Hover menu chính */
+.nav-links > li:hover {
     color: #fff;
+
+    text-shadow:
+        0 0 5px rgba(255, 255, 255, 0.8),
+        0 0 10px rgba(108, 204, 255, 0.8),
+        0 0 20px rgba(108, 204, 255, 0.5);
 }
 
-.nav-links li.active::after {
+/* Trang hiện tại */
+.nav-links > li.active {
+    color: #fff;
+
+    text-shadow:
+        0 0 5px rgba(255, 255, 255, 0.8),
+        0 0 10px rgba(108, 204, 255, 0.8),
+        0 0 20px rgba(108, 204, 255, 0.5);
+}
+
+/* Thanh xanh dưới chân menu */
+.nav-links > li::after {
     content: '';
     position: absolute;
+
+    left: 50%;
     bottom: 0;
-    left: 0;
+
     width: 100%;
     height: 3px;
+
     background-color: #6cf;
+
+    transform: translateX(-50%) scaleX(0);
+    transform-origin: center;
+
+    transition: transform 0.3s ease;
 }
 
-/* Dropdown Menu (Tư liệu) */
+/* Hover mới hiện thanh xanh */
+.nav-links > li:hover::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+/* =========================
+   DROPDOWN MENU
+========================= */
 .dropdown-menu {
     position: absolute;
     top: 66px;
     left: 0;
-    background-color: rgba(0, 0, 0, 0.6);
-    backdrop-filter: blur(5px);
-    list-style: none;
     width: 150px;
+    list-style: none;
     display: none;
     flex-direction: column;
     padding: 10px 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
 }
 
-.nav-links li:hover .dropdown-menu {
+/* Hiện dropdown */
+.nav-links > li:hover .dropdown-menu {
     display: flex;
 }
 
+/* Item dropdown */
 .dropdown-menu li {
     height: 40px;
     padding: 0 20px;
+    display: flex;
+    align-items: center;
     color: #ccc;
     font-size: 14px;
+    text-shadow: none;
 }
 
+/* Link dropdown */
+.dropdown-menu li a {
+    color: inherit;
+    text-decoration: none;
+    width: 100%;
+}
+
+/* Hover dropdown */
 .dropdown-menu li:hover {
     color: #fff;
     background-color: rgba(255, 255, 255, 0.1);
+    text-shadow: none;
 }
 
 /* Right Actions */
@@ -151,7 +211,7 @@ header {
 
 /* --- MAIN CONTENT (HERO) --- */
 main {
-    height: calc(100vh - 66px);
+    height: 100vh;
     position: relative;
     display: flex;
     flex-direction: column;
@@ -180,8 +240,8 @@ main {
     font-size: 0;
     cursor: pointer;
     outline: none;
-    transition: background-color 0.2s linear; 
-} 
+    transition: background-color 0.2s linear;
+}
 
 .play-button:hover {
     background: transparent;
@@ -200,10 +260,12 @@ main {
     background: url('./image/Play.png') no-repeat;
     background-position: center top;
 }
+
 .play-button:hover::before {
     background: url('./image/Play.png') no-repeat;
     background-position: center bottom;
 }
+
 .hero-text {
     color: #fff;
     font-size: 24px;
@@ -321,7 +383,6 @@ main {
 }
 
 @keyframes bounce {
-
     0%,
     20%,
     50%,
@@ -372,6 +433,104 @@ main {
     width: 100%;
     height: 910px;
     background: url('./image/news_bg.29770c4.jpg');
+    color: #fff;
+}
+
+.news h3 {
+    font-family: tahoma, arial;
+    position: relative;
+    margin: 183px auto 60px;
+    display: inline-block;
+    font-size: 50px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.news h3::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 430px;
+    /* tăng độ dài */
+    height: 14px;
+    transform: translate(calc(-100% - 20px), -50%);
+    background: url('./image/line-news.png') no-repeat center center / contain;
+}
+
+.news h3::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 430px;
+    height: 14px;
+    transform: translate(calc(100% + 20px), -50%) rotateY(180deg);
+    background: url('./image/line-news.png') no-repeat center center / contain;
+}
+
+/* NEWS-MAIN */
+.news-main {
+    display: flex;
+    justify-content: center;
+}
+
+/* Slide-Show */
+.slider-show {
+    width: 650px;
+    height: 400px;
+    overflow: hidden;
+    position: relative;
+}
+
+.slides {
+    display: flex;
+    width: 400%;
+    height: 100%;
+
+    animation: slide 20s infinite;
+    /* 4 ảnh × 5 giây = 20 giây */
+}
+
+.slides img {
+    width: 25%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes slide {
+
+    0%,
+    20% {
+        transform: translateX(0);
+    }
+
+    25%,
+    45% {
+        transform: translateX(-25%);
+    }
+
+    50%,
+    70% {
+        transform: translateX(-50%);
+    }
+
+    75%,
+    95% {
+        transform: translateX(-75%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+/* News-content */
+.news-content {
+    position: relative;
+    width: 640px;
+    margin: 0;
+    background: rgba(38, 18, 12, .62);
 }
 
 /* --- PHẦN CÁC QUỐC GIA --- */
