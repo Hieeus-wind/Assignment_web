@@ -10,6 +10,54 @@
 </head>
 
 <body>
+    <div id="login-popup" class="login-popup">
+
+        <div class="login-popup-content">
+
+            <a href="#" class="login-close">
+                <i class="fas fa-times"></i>
+            </a>
+
+            <img src="./image/logo_genshin.png" alt="Logo" class="login-logo">
+
+            <h2>Đăng Nhập Tài Khoản</h2>
+
+            <input type="text" placeholder="Tên Người Dùng/Email">
+
+            <input type="password" placeholder="Mật Khẩu">
+
+            <button class="login-submit">
+                Đăng Nhập
+            </button>
+
+            <div class="login-links-popup">
+                <a href="#">Gặp Khó Khăn</a>
+                <a href="#">Đăng Ký Ngay</a>
+            </div>
+
+            <div class="login-separator">
+                Đăng nhập bằng phương thức khác
+            </div>
+
+            <div class="social-login">
+
+                <a href="#">
+                    <i class="fab fa-google"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-apple"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
     <video autoplay muted loop id="bg-video">
         <source src="./video/bg.3e78e80.mp4" type="video/mp4">
         Trình duyệt của bạn không hỗ trợ video nền.
@@ -37,23 +85,25 @@
                     <li><a href="">Truyện Tranh</a></li>
                 </ul>
             </li>
-            <li><a href="">HoYoLAB</a></li>
+            <li><a href="contact.html">Hỗ Trợ</a></li>
             <li><a href="">Trung Tâm Nạp</a></li>
             <li><a href="">Mã Quà</a></li>
         </ul>
 
         <div class="header-actions">
-            <div class="login-btn">
-                Đăng Nhập <i class="fas fa-user-circle" style="font-size: 20px;"></i>
-            </div>
+            <a href="#login-popup" class="login-btn" style="text-decoration: none;">
+                Đăng Nhập
+                <i class="fas fa-user-circle"></i>
+            </a>
+
             <button class="download-btn">Tải Game</button>
         </div>
     </header>
 
-    <div class="floating-widget">
+    <!-- <div class="floating-widget">
         <img src="https://via.placeholder.com/120x120/0044cc/ffffff?text=Diamond" alt="Trang Chuyên Đề">
         <div class="badge-text">Trang Chuyên Đề<br>Thiên Tinh Kỳ Vực</div>
-    </div>
+    </div> -->
 
     <main>
         <div class="play-section">
@@ -147,7 +197,7 @@
             </div>
 
 
-            <div class="news-content">
+            <div class="news-container-index">
 
                 <div class="news-tab">
                     <span>Mới</span>
@@ -307,6 +357,20 @@
             </div>
         </div>
     </section>
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/6a324207b6462d1d441115a1/1jra53rh4';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
 </body>
 
 </html>

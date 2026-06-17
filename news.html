@@ -10,6 +10,55 @@
 </head>
 
 <body>
+    <div id="login-popup" class="login-popup">
+
+        <div class="login-popup-content">
+
+            <a href="#" class="login-close">
+                <i class="fas fa-times"></i>
+            </a>
+
+            <img src="./image/logo_genshin.png" alt="Logo" class="login-logo">
+
+            <h2>Đăng Nhập Tài Khoản</h2>
+
+            <input type="text" placeholder="Tên Người Dùng/Email">
+
+            <input type="password" placeholder="Mật Khẩu">
+
+            <button class="login-submit">
+                Đăng Nhập
+            </button>
+
+            <div class="login-links-popup">
+                <a href="#">Gặp Khó Khăn</a>
+                <a href="#">Đăng Ký Ngay</a>
+            </div>
+
+            <div class="login-separator">
+                Đăng nhập bằng phương thức khác
+            </div>
+
+            <div class="social-login">
+                <a href="#">
+                    <i class="fab fa-google"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-apple"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
     <header>
         <div class="logo">
             <a href="index.html">
@@ -38,23 +87,134 @@
         </ul>
 
         <div class="header-actions">
-            <div class="login-btn">
-                Đăng Nhập <i class="fas fa-user-circle" style="font-size: 20px;"></i>
-            </div>
+            <a href="#login-popup" class="login-btn" style="text-decoration: none;">
+                Đăng Nhập
+                <i class="fas fa-user-circle"></i>
+            </a>
+            
             <button class="download-btn">Tải Game</button>
         </div>
     </header>
 
     <main class="main-news">
-        <div class="body">
-            <ul class="recommend">
-                <li title="Sự kiện Web Đến giờ vận động rồi! Đã mở hạng giờ!" class="recommend_item"></li>
-                <a href="">
+        <div class="news-container">
+            <div class="news-card">
+                <div class="news-image">
+                    <div class="image-wrapper">
+                        <img src="./image/news-image-slideshow-1.jpg" alt="hình 1">
+                    </div>
+                </div>
 
-                </a>
-            </ul>
-            <ul></ul>
-            <ul></ul>
+                <div class="news-content">
+                    <div class="news-content">
+                        <h3 class="news-title">Sự Kiện Web "Đến Giờ Vận Động Rồi!" Đã Mở Hạn Giờ!</h3>
+                        <p class="news-summary">
+                            Trong thời gian diễn ra sự kiện,
+                            Nhà Lữ Hành hoàn thành nhiệm vụ trên trang web sẽ nhận được phần thưởng Nguyên Thạch,
+                            Tinh Thể Tái Hiện, đạo cụ "Thiên Tinh Kỳ Vực" và các phần thưởng khác.
+                            Chi tiết nhiệm vụ vui lòng xem tại trang sự kiện.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-image">
+                    <div class="image-wrapper">
+                        <img src="./image/news-image-slideshow-2.jpg" alt="hình 2">
+                    </div>
+                </div>
+
+                <div class="news-content">
+                    <h3 class="news-title">[Genshin Impact] Giới Thiệu Nhân Vật - Lohen: "Kiệt Tác"</h3>
+                    <p class="news-summary">
+                        Lohen coi trọng từng trận chiến và luôn dốc toàn lực vào đó.
+                    </p>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-image">
+                    <div class="image-wrapper">
+                        <img src="./image/news-image-slideshow-4.jpg" alt="hình 3">
+                    </div>
+                </div>
+
+                <div class="news-content">
+                    <h3 class="news-title">Công Bố Bảng Xếp Hạng Bí Ẩn Của Quân Viễn Chinh... Chúc Mừng Lohen Vinh Dự
+                        Đứng Đầu!</h3>
+                    <p class="news-summary">
+                        "Trong đội viễn chinh, ai là người thuần túy đam mê chiến đấu, chẳng màng đến việc có giành được
+                        vinh quang hay không?"
+                    </p>
+                </div>
+            </div>
         </div>
     </main>
+
+    <section class="news-section">
+
+        <div class="news-tabs">
+            <button class="active">Mới</button>
+            <button>Thông tin</button>
+            <button>Bản Tin</button>
+            <button>Sự Kiện</button>
+        </div>
+
+        <div class="news-list-page">
+
+            <div class="news-item">
+
+                <div class="news-image-section">
+                    <img src="./image/news-image-slideshow-1.jpg" alt="">
+                </div>
+
+                <div class="news-info">
+
+                    <h2 class="news-title-section">
+                        Sự Kiện Web "Đến Giờ Vận Động Rồi!" Đã Mở Hạn Giờ!
+                    </h2>
+
+                    <p class="news-desc">
+                        Trong thời gian diễn ra sự kiện, Nhà Lữ Hành hoàn thành nhiệm vụ
+                        trên trang web sẽ nhận được phần thưởng...
+                    </p>
+
+                    <div class="news-footer">
+                        <span>10/06/2026</span>
+                        <a href="#">Thông tin</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="news-item">
+
+                <div class="news-image-section">
+                    <img src="./image/news-image-slideshow-2.jpg" alt="">
+                </div>
+
+                <div class="news-info">
+
+                    <h2 class="news-title-section">
+                        [Genshin Impact] Giới Thiệu Nhân Vật - Lohen: "Kiệt Tác"
+                    </h2>
+
+                    <p class="news-desc">
+                        Lohen coi trọng từng trận chiến và luôn dốc toàn lực vào đó.
+                    </p>
+
+                    <div class="news-footer">
+                        <span>08/06/2026</span>
+                        <a href="#">Thông tin</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
 </body>

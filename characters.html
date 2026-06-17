@@ -10,6 +10,55 @@
 </head>
 
 <body>
+    <div id="login-popup" class="login-popup">
+
+        <div class="login-popup-content">
+
+            <a href="#" class="login-close">
+                <i class="fas fa-times"></i>
+            </a>
+
+            <img src="./image/logo_genshin.png" alt="Logo" class="login-logo">
+
+            <h2>Đăng Nhập Tài Khoản</h2>
+
+            <input type="text" placeholder="Tên Người Dùng/Email">
+
+            <input type="password" placeholder="Mật Khẩu">
+
+            <button class="login-submit">
+                Đăng Nhập
+            </button>
+
+            <div class="login-links-popup">
+                <a href="#">Gặp Khó Khăn</a>
+                <a href="#">Đăng Ký Ngay</a>
+            </div>
+
+            <div class="login-separator">
+                Đăng nhập bằng phương thức khác
+            </div>
+
+            <div class="social-login">
+                <a href="#">
+                    <i class="fab fa-google"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-apple"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
     <header>
         <div class="logo">
             <a href="index.html">
@@ -18,10 +67,13 @@
         </div>
 
         <ul class="nav-links">
-            <li class="active"><a href="index.html">Trang chủ</a></li>
+            <li><a href="index.html">Trang chủ</a></li>
             <li><a href="news.html">Tin Tức</a></li>
-            <li><a href="characters.html">Nhân Vật</a></li>
-            <li>Tư liệu <i class="fas fa-caret-down" style="margin-left: 5px;"></i>
+            <li class="active"><a href="characters.html">Nhân Vật</a></li>
+            <li>
+                Tư liệu
+                <i class="fas fa-caret-down"></i>
+
                 <ul class="dropdown-menu">
                     <li><a href="">Giới thiệu game</a></li>
                     <li><a href="">Thế Giới</a></li>
@@ -29,16 +81,210 @@
                     <li><a href="">Truyện Tranh</a></li>
                 </ul>
             </li>
-            <li><a href="">HoYoLAB</a></li>
+            <li><a href="contact.html">Hỗ trợ</a></li>
             <li><a href="">Trung Tâm Nạp</a></li>
             <li><a href="">Mã Quà</a></li>
         </ul>
 
         <div class="header-actions">
-            <div class="login-btn">
-                Đăng Nhập <i class="fas fa-user-circle" style="font-size: 20px;"></i>
-            </div>
+            <a href="#login-popup" class="login-btn" style="text-decoration: none;">
+                Đăng Nhập
+                <i class="fas fa-user-circle"></i>
+            </a>
+            
             <button class="download-btn">Tải Game</button>
         </div>
     </header>
+
+    <main class="main-news">
+
+        <div class="bg bg1"></div>
+        <div class="bg bg2"></div>
+
+        <section class="character-section">
+
+            <!-- Radio -->
+            <input type="radio" name="character" id="jean" checked>
+            <input type="radio" name="character" id="amber">
+            <input type="radio" name="character" id="lisa">
+            <input type="radio" name="character" id="kaeya">
+            <input type="radio" name="character" id="diluc">
+
+            <!-- Background -->
+            <div class="character-bg"></div>
+
+
+            <!-- Character Container -->
+            <div class="characters">
+
+                <!-- JEAN -->
+                <div class="character-card jean">
+
+                    <div class="character-info">
+                        <div class="title-line"></div>
+
+                        <h1>JEAN</h1>
+
+                        <div class="element-box">
+                            Nguyên Tố: Phong
+                        </div>
+
+                        <div class="character-description">
+                            Là quyền đội trưởng của Đội Kỵ Sĩ Tây Phong.
+                        </div>
+
+                        <div class="character-quote">
+                            Gió ơi, hãy trả lời ta!
+                        </div>
+                    </div>
+
+                    <div class="character-image">
+                        <img src="./image/Jean_model.png" alt="">
+                    </div>
+
+                </div>
+
+                <!-- AMBER -->
+                <div class="character-card amber">
+
+                    <div class="character-info">
+                        <div class="title-line"></div>
+
+                        <h1>AMBER</h1>
+
+                        <div class="element-box">
+                            Nguyên Tố: Hỏa
+                        </div>
+
+                        <div class="character-description">
+                            Kỵ Sĩ Trinh Sát duy nhất của Mondstadt.
+                        </div>
+
+                        <div class="character-quote">
+                            Cùng xuất phát nào!
+                        </div>
+                    </div>
+
+                    <div class="character-image">
+                        <img src="./image/Amber_model.png" alt="">
+                    </div>
+
+                </div>
+
+                <!-- LISA -->
+                <div class="character-card lisa">
+
+                    <div class="character-info">
+                        <div class="title-line"></div>
+
+                        <h1>LISA</h1>
+
+                        <div class="element-box">
+                            Nguyên Tố: Lôi
+                        </div>
+
+                        <div class="character-description">
+                            Thủ thư của Đội Kỵ Sĩ Tây Phong.
+                        </div>
+
+                        <div class="character-quote">
+                            Chị đây đang rất hứng thú đấy.
+                        </div>
+                    </div>
+
+                    <div class="character-image">
+                        <img src="./image/Lisa_model.png" alt="">
+                    </div>
+
+                </div>
+
+                <!-- KAEYA -->
+                <div class="character-card kaeya">
+
+                    <div class="character-info">
+                        <div class="title-line"></div>
+
+                        <h1>KAEYA</h1>
+
+                        <div class="element-box">
+                            Nguyên Tố: Băng
+                        </div>
+
+                        <div class="character-description">
+                            Đội trưởng Kỵ Binh của Tây Phong.
+                        </div>
+
+                        <div class="character-quote">
+                            Mọi chuyện đều nằm trong kế hoạch.
+                        </div>
+                    </div>
+
+                    <div class="character-image">
+                        <img src="./image/Kaeya_model.png" alt="">
+                    </div>
+
+                </div>
+
+                <!-- DILUC -->
+                <div class="character-card diluc">
+
+                    <div class="character-info">
+                        <div class="title-line"></div>
+
+                        <h1>DILUC</h1>
+
+                        <div class="element-box">
+                            Nguyên Tố: Hỏa
+                        </div>
+
+                        <div class="character-description">
+                            Chủ nhân của Dawn Winery.
+                        </div>
+
+                        <div class="character-quote">
+                            Bình minh đang đến.
+                        </div>
+                    </div>
+
+                    <div class="character-image">
+                        <img src="./image/Diluc_model.png" alt="">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Slider -->
+            <div class="character-slider">
+
+                <label for="jean" class="thumb">
+                    <img src="./image/Jean_character.png" alt="">
+                    <span>Jean</span>
+                </label>
+
+                <label for="amber" class="thumb">
+                    <img src="./image/Amber_character.png" alt="">
+                    <span>Amber</span>
+                </label>
+
+                <label for="lisa" class="thumb">
+                    <img src="./image/Lisa_character.png" alt="">
+                    <span>Lisa</span>
+                </label>
+
+                <label for="kaeya" class="thumb">
+                    <img src="./image/Kaeya_character.png" alt="">
+                    <span>Kaeya</span>
+                </label>
+
+                <label for="diluc" class="thumb">
+                    <img src="./image/Diluc_character.png" alt="">
+                    <span>Diluc</span>
+                </label>
+
+            </div>
+
+        </section>
+
+    </main>
 </body>

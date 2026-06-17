@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genshin Impact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="login-popup" class="login-popup">
+
+        <div class="login-popup-content">
+
+            <a href="#" class="login-close">
+                <i class="fas fa-times"></i>
+            </a>
+
+            <img src="./image/logo_genshin.png" alt="Logo" class="login-logo">
+
+            <h2>Đăng Nhập Tài Khoản</h2>
+
+            <input type="text" placeholder="Tên Người Dùng/Email">
+
+            <input type="password" placeholder="Mật Khẩu">
+
+            <button class="login-submit">
+                Đăng Nhập
+            </button>
+
+            <div class="login-links-popup">
+                <a href="#">Gặp Khó Khăn</a>
+                <a href="#">Đăng Ký Ngay</a>
+            </div>
+
+            <div class="login-separator">
+                Đăng nhập bằng phương thức khác
+            </div>
+
+            <div class="social-login">
+                <a href="#">
+                    <i class="fab fa-google"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-apple"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="./image/logo_genshin.png" alt="logo">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="news.html">Tin Tức</a></li>
+            <li><a href="characters.html">Nhân Vật</a></li>
+            <li>
+                Tư liệu
+                <i class="fas fa-caret-down"></i>
+
+                <ul class="dropdown-menu">
+                    <li><a href="">Giới thiệu game</a></li>
+                    <li><a href="">Thế Giới</a></li>
+                    <li><a href="">Tạp Chí</a></li>
+                    <li><a href="">Truyện Tranh</a></li>
+                </ul>
+            </li>
+            <li class="active"><a href="">Hỗ Trợ</a></li>
+            <li><a href="">Trung Tâm Nạp</a></li>
+            <li><a href="">Mã Quà</a></li>
+        </ul>
+
+        <div class="header-actions">
+            <a href="#login-popup" class="login-btn" style="text-decoration: none;">
+                Đăng Nhập
+                <i class="fas fa-user-circle"></i>
+            </a>
+
+            <button class="download-btn">Tải Game</button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="contact-hero">
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1>LIÊN HỆ VỚI CHÚNG TÔI</h1>
+
+            <p>
+                Chúng tôi luôn sẵn sàng hỗ trợ Nhà Lữ Hành
+                trên mọi hành trình tại Teyvat.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-wrapper">
+
+        <!-- LEFT -->
+        <aside class="contact-sidebar">
+
+            <div class="card">
+                <h3>CÁCH LIÊN HỆ KHÁC</h3>
+
+                <div class="info-item">
+                    <h4>LIVE CHAT</h4>
+                    <p>Trò chuyện với đội ngũ hỗ trợ.</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>EMAIL</h4>
+                    <p>support@teyvat.com</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>HOTLINE</h4>
+                    <p>1900 1236</p>
+                </div>
+
+            </div>
+
+            <div class="card faq-card">
+
+                <h3>CÂU HỎI THƯỜNG GẶP</h3>
+
+                <ul>
+                    <li>Khôi phục tài khoản</li>
+                    <li>Vấn đề nạp tiền</li>
+                    <li>Báo lỗi trong game</li>
+                    <li>Quy tắc cộng đồng</li>
+                </ul>
+
+            </div>
+
+        </aside>
+
+        <!-- RIGHT -->
+        <div class="support-form">
+
+            <h2>GỬI YÊU CẦU HỖ TRỢ</h2>
+
+            <form>
+
+                <div class="form-group">
+                    <label>Loại vấn đề</label>
+
+                    <select>
+                        <option>Chọn loại vấn đề</option>
+                        <option>Tài khoản</option>
+                        <option>Nạp tiền</option>
+                        <option>Báo lỗi</option>
+                    </select>
+                </div>
+
+                <div class="row">
+
+                    <div class="form-group">
+                        <label>Nền tảng</label>
+
+                        <select>
+                            <option>PC</option>
+                            <option>Android</option>
+                            <option>iOS</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>UID</label>
+
+                        <input type="text" placeholder="Nhập UID">
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label>Email liên hệ</label>
+
+                    <input type="email" placeholder="example@gmail.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Tiêu đề</label>
+
+                    <input type="text" placeholder="Nhập tiêu đề">
+                </div>
+
+                <div class="form-group">
+                    <label>Nội dung chi tiết</label>
+
+                    <textarea rows="8" placeholder="Mô tả vấn đề của bạn..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Đính kèm ảnh</label>
+
+                    <input type="file">
+                </div>
+
+                <button type="submit">
+                    GỬI YÊU CẦU
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>GENSHIN IMPACT</h2>
+        <p>© 2026 HoYoverse Inspired Design</p>
+    </footer>
+</body>
