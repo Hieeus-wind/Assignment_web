@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genshin Impact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="login-popup" class="login-popup">
+
+        <div class="login-popup-content">
+
+            <a href="#" class="login-close">
+                <i class="fas fa-times"></i>
+            </a>
+
+            <img src="./image/logo_genshin.png" alt="Logo" class="login-logo">
+
+            <h2>Đăng Nhập Tài Khoản</h2>
+
+            <input type="text" placeholder="Tên Người Dùng/Email">
+
+            <input type="password" placeholder="Mật Khẩu">
+
+            <button class="login-submit">
+                Đăng Nhập
+            </button>
+
+            <div class="login-links-popup">
+                <a href="#">Gặp Khó Khăn</a>
+                <a href="#">Đăng Ký Ngay</a>
+            </div>
+
+            <div class="login-separator">
+                Đăng nhập bằng phương thức khác
+            </div>
+
+            <div class="social-login">
+                <a href="#">
+                    <i class="fab fa-google"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-apple"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="./image/logo_genshin.png" alt="logo">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="news.html">Tin Tức</a></li>
+            <li><a href="characters.html">Nhân Vật</a></li>
+            <li>
+                Tư liệu
+                <i class="fas fa-caret-down"></i>
+
+                <ul class="dropdown-menu">
+                    <li><a href="">Giới thiệu game</a></li>
+                    <li><a href="">Thế Giới</a></li>
+                    <li><a href="">Tạp Chí</a></li>
+                    <li><a href="">Truyện Tranh</a></li>
+                </ul>
+            </li>
+            <li><a href="contact.html">Hỗ trợ</a></li>
+            <li class="active"><a href="napthe.html">Trung Tâm Nạp</a></li>
+            <li><a href="">Mã Quà</a></li>
+        </ul>
+
+        <div class="header-actions">
+            <a href="#login-popup" class="login-btn" style="text-decoration: none;">
+                Đăng Nhập
+                <i class="fas fa-user-circle"></i>
+            </a>
+
+            <button class="download-btn">Tải Game</button>
+        </div>
+    </header>
+
+    <section class="topup-page">
+
+        <div class="topup-category-list">
+            <button class="topup-active">Tất Cả</button>
+            <button>Không Nguyệt Chúc Phúc</button>
+            <button>Nhật Ký Hành Trình</button>
+            <button>Đá Sáng Thế</button>
+        </div>
+
+        <div class="topup-grid">
+
+            <!-- Card 1 -->
+            <div class="topup-card">
+
+                <div class="topup-image">
+
+                    <img src="./image/blessing.png" alt="">
+
+                    <div class="topup-bonus">
+                        <img src="./image/crystal.png" alt="">
+                        <span>24</span>
+                    </div>
+
+                </div>
+
+                <div class="topup-content">
+                    <h3>Không Nguyệt Chúc Phúc</h3>
+                </div>
+
+                <button class="topup-btn">
+                    129.000 đ
+                </button>
+
+            </div>
+
+            <!-- Card 2 -->
+            <div class="topup-card">
+
+                <div class="topup-image">
+
+                    <img src="./image/battlepass.png" alt="">
+
+                    <div class="topup-bonus">
+                        <img src="./image/crystal.png" alt="">
+                        <span>54</span>
+                    </div>
+
+                </div>
+
+                <div class="topup-content">
+                    <h3>Nhật Ký Hành Trình Trân Châu</h3>
+                </div>
+
+                <button class="topup-btn">
+                    249.000 đ
+                </button>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="topup-card">
+
+                <div class="topup-image">
+
+                    <img src="./image/pearl.png" alt="">
+
+                    <div class="topup-bonus">
+                        <img src="./image/crystal.png" alt="">
+                        <span>102</span>
+                    </div>
+
+                </div>
+
+                <div class="topup-content">
+                    <h3>Bài Ca Trân Châu</h3>
+
+                    <!-- <p class="topup-old-price">
+                        548.000 đ
+                    </p> -->
+                </div>
+
+                <button class="topup-btn">
+                    499.000 đ
+                </button>
+
+            </div>
+
+            <!-- Card 4 -->
+            <div class="topup-card">
+
+                <div class="topup-image">
+
+                    <div class="topup-ribbon">
+                        Gấp Đôi +60
+                    </div>
+
+                    <img src="./image/crystal60.png" alt="">
+
+                    <div class="topup-bonus">
+                        <img src="./image/crystal.png" alt="">
+                        <span>5</span>
+                    </div>
+
+                </div>
+
+                <div class="topup-content">
+                    <h3>Đá Sáng Thế ×60</h3>
+                </div>
+
+                <button class="topup-btn">
+                    25.000 đ
+                </button>
+
+            </div>
+
+            <!-- Card 5 -->
+            <div class="topup-card">
+
+                <div class="topup-image">
+
+                    <div class="topup-ribbon">
+                        Gấp Đôi +300
+                    </div>
+
+                    <img src="./image/crystal300.png" alt="">
+
+                    <div class="topup-bonus">
+                        <img src="./image/crystal.png" alt="">
+                        <span>24</span>
+                    </div>
+
+                </div>
+
+                <div class="topup-content">
+                    <h3>Đá Sáng Thế ×300</h3>
+                </div>
+
+                <button class="topup-btn">
+                    129.000 đ
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+</body>
+
+</html>

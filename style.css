@@ -1381,266 +1381,262 @@ input[type="radio"] {
 }
 
 /* CONTACT */
-.contact-hero{
-    position:relative;
+.contact-hero {
+    position: relative;
 
-    height:500px;
+    height: 500px;
 
-    background:url("image/mondstadt.jpg")
-        center/cover no-repeat;
+    background: url("image/mondstadt.jpg") center/cover no-repeat;
 
-    display:flex;
-    justify-content:center;
-    align-items:center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
-    text-align:center;
+    text-align: center;
 }
 
-.overlay{
-    position:absolute;
-    inset:0;
+.overlay {
+    position: absolute;
+    inset: 0;
 
-    background:rgba(0,0,0,.35);
+    background: rgba(0, 0, 0, .35);
 }
 
-.hero-content{
-    position:relative;
-    z-index:2;
+.hero-content {
+    position: relative;
+    z-index: 2;
 
-    color:white;
+    color: white;
 
-    width:80%;
+    width: 80%;
 }
 
-.hero-content h1{
-    font-family:"Cinzel",serif;
+.hero-content h1 {
+    font-family: "Cinzel", serif;
 
-    font-size:5rem;
+    font-size: 5rem;
 
-    margin-bottom:20px;
+    margin-bottom: 20px;
 
-    letter-spacing:3px;
+    letter-spacing: 3px;
 }
 
-.hero-content p{
-    font-size:1.8rem;
+.hero-content p {
+    font-size: 1.8rem;
 }
 
 /* MAIN SECTION */
 
-.contact-wrapper{
-    max-width:1400px;
+.contact-wrapper {
+    max-width: 1400px;
 
-    margin:-80px auto 100px;
+    margin: -80px auto 100px;
 
-    padding:0 40px;
+    padding: 0 40px;
 
-    display:grid;
+    display: grid;
 
     grid-template-columns:
-    350px 1fr;
+        350px 1fr;
 
-    gap:40px;
+    gap: 40px;
 
-    position:relative;
-    z-index:5;
+    position: relative;
+    z-index: 5;
 }
 
 /* SIDEBAR */
 
-.card{
-    background:white;
+.card {
+    background: white;
 
-    border-radius:20px;
+    border-radius: 20px;
 
-    padding:30px;
+    padding: 30px;
 
-    margin-bottom:30px;
+    margin-bottom: 30px;
 
     box-shadow:
-    0 10px 30px rgba(0,0,0,.08);
+        0 10px 30px rgba(0, 0, 0, .08);
 }
 
-.card h3{
-    text-align:center;
+.card h3 {
+    text-align: center;
 
-    margin-bottom:25px;
+    margin-bottom: 25px;
 
-    font-family:"Cinzel";
+    font-family: "Cinzel";
 }
 
-.info-item{
-    margin-bottom:25px;
+.info-item {
+    margin-bottom: 25px;
 }
 
-.info-item h4{
-    color:#274690;
+.info-item h4 {
+    color: #274690;
 
-    margin-bottom:5px;
+    margin-bottom: 5px;
 }
 
-.faq-card ul{
-    list-style:none;
+.faq-card ul {
+    list-style: none;
 }
 
-.faq-card li{
-    padding:15px 0;
+.faq-card li {
+    padding: 15px 0;
 
-    border-bottom:1px solid #ddd;
+    border-bottom: 1px solid #ddd;
 
-    cursor:pointer;
+    cursor: pointer;
 }
 
 /* FORM */
 
-.support-form{
-    background:white;
+.support-form {
+    background: white;
 
-    border-radius:25px;
+    border-radius: 25px;
 
-    padding:50px;
+    padding: 50px;
 
     box-shadow:
-    0 10px 40px rgba(0,0,0,.08);
+        0 10px 40px rgba(0, 0, 0, .08);
 }
 
-.support-form h2{
-    text-align:center;
+.support-form h2 {
+    text-align: center;
 
-    margin-bottom:40px;
+    margin-bottom: 40px;
 
-    font-family:"Cinzel";
+    font-family: "Cinzel";
 
-    color:#274690;
+    color: #274690;
 }
 
-.form-group{
-    margin-bottom:25px;
+.form-group {
+    margin-bottom: 25px;
 }
 
-.form-group label{
-    display:block;
+.form-group label {
+    display: block;
 
-    margin-bottom:10px;
+    margin-bottom: 10px;
 
-    font-weight:600;
+    font-weight: 600;
 }
 
 .form-group input,
 .form-group select,
-.form-group textarea{
+.form-group textarea {
 
-    width:100%;
+    width: 100%;
 
-    border:1px solid #d7d7d7;
+    border: 1px solid #d7d7d7;
 
-    padding:15px;
+    padding: 15px;
 
-    border-radius:10px;
+    border-radius: 10px;
 
-    outline:none;
+    outline: none;
 
-    font-size:1rem;
+    font-size: 1rem;
 }
 
 .form-group input:focus,
 .form-group textarea:focus,
-.form-group select:focus{
-    border-color:#4c7cff;
+.form-group select:focus {
+    border-color: #4c7cff;
 }
 
-.row{
-    display:grid;
+.row {
+    display: grid;
 
     grid-template-columns:
-    1fr 1fr;
+        1fr 1fr;
 
-    gap:20px;
+    gap: 20px;
 }
 
-.support-form button{
-    width:100%;
-    border:none;
-    padding:18px;
-    border-radius:12px;
-    cursor:pointer;
-    font-size:1rem;
-    font-weight:600;
-    color:white;
+.support-form button {
+    width: 100%;
+    border: none;
+    padding: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
     background:
-    linear-gradient(
-        135deg,
-        #315fa8,
-        #19376d
-    );
+        linear-gradient(135deg,
+            #315fa8,
+            #19376d);
 
-    transition:.3s;
+    transition: .3s;
 }
 
-.support-form button:hover{
-    transform:translateY(-3px);
+.support-form button:hover {
+    transform: translateY(-3px);
 }
 
-.form-group input[type="file"]{
-    width:100%;
+.form-group input[type="file"] {
+    width: 100%;
 
-    padding:10px;
+    padding: 10px;
 
-    border:2px dashed #d8c7a4;
+    border: 2px dashed #d8c7a4;
 
-    border-radius:12px;
+    border-radius: 12px;
 
-    background:#faf8f2;
+    background: #faf8f2;
 }
 
-.form-group input[type="file"]::file-selector-button{
+.form-group input[type="file"]::file-selector-button {
 
-    background:linear-gradient(
-        135deg,
-        #315fa8,
-        #19376d
-    );
+    background: linear-gradient(135deg,
+            #315fa8,
+            #19376d);
 
-    color:white;
-    border:none;
-    padding:10px 18px;
-    border-radius:8px;
-    cursor:pointer;
-    margin-right:15px;
-    transition:.3s;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 15px;
+    transition: .3s;
 }
 
-.form-group input[type="file"]::file-selector-button:hover{
-    transform:translateY(-2px);
+.form-group input[type="file"]::file-selector-button:hover {
+    transform: translateY(-2px);
 }
+
 /* FOOTER */
 
-footer{
-    background:#16284d;
-    color:white;
-    text-align:center;
-    padding:50px 20px;
+footer {
+    background: #16284d;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
 }
 
-footer h2{
-    font-family:"Cinzel";
-    margin-bottom:10px;
+footer h2 {
+    font-family: "Cinzel";
+    margin-bottom: 10px;
 }
 
 /* RESPONSIVE */
-@media(max-width:992px){
+@media(max-width:992px) {
 
-    .contact-wrapper{
+    .contact-wrapper {
 
-        grid-template-columns:1fr;
+        grid-template-columns: 1fr;
     }
 
-    .row{
-        grid-template-columns:1fr;
+    .row {
+        grid-template-columns: 1fr;
     }
 
-    .hero-content h1{
-        font-size:3rem;
+    .hero-content h1 {
+        font-size: 3rem;
     }
 }
 
@@ -1648,10 +1644,10 @@ footer h2{
    LOGIN POPUP
 ========================== */
 
-.login-popup{
+.login-popup {
     position: fixed;
     inset: 0;
-    background: rgba(0,0,0,.65);
+    background: rgba(0, 0, 0, .65);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1661,12 +1657,12 @@ footer h2{
     z-index: 99999;
 }
 
-.login-popup:target{
+.login-popup:target {
     opacity: 1;
     visibility: visible;
 }
 
-.login-popup-content{
+.login-popup-content {
     width: 700px;
     max-width: 90%;
     background: #fff;
@@ -1675,7 +1671,7 @@ footer h2{
     position: relative;
 }
 
-.login-close{
+.login-close {
     position: absolute;
     top: 20px;
     right: 25px;
@@ -1684,19 +1680,19 @@ footer h2{
     text-decoration: none;
 }
 
-.login-logo{
+.login-logo {
     display: block;
     width: 220px;
     margin: 0 auto 20px;
 }
 
-.login-popup-content h2{
+.login-popup-content h2 {
     text-align: center;
     margin-bottom: 35px;
     font-size: 42px;
 }
 
-.login-popup-content input{
+.login-popup-content input {
     width: 100%;
     height: 65px;
     margin-bottom: 20px;
@@ -1706,7 +1702,7 @@ footer h2{
     font-size: 20px;
 }
 
-.login-submit{
+.login-submit {
     width: 100%;
     height: 65px;
     border: none;
@@ -1718,31 +1714,31 @@ footer h2{
     cursor: pointer;
 }
 
-.login-links-popup{
+.login-links-popup {
     display: flex;
     justify-content: space-between;
     margin-top: 25px;
 }
 
-.login-links-popup a{
+.login-links-popup a {
     text-decoration: none;
     color: #c8a96a;
     font-size: 22px;
 }
 
-.login-separator{
+.login-separator {
     text-align: center;
     margin: 35px 0;
     color: #999;
 }
 
-.social-login{
+.social-login {
     display: flex;
     justify-content: center;
     gap: 25px;
 }
 
-.social-login a{
+.social-login a {
     width: 60px;
     height: 60px;
     border-radius: 50%;
@@ -1753,4 +1749,252 @@ footer h2{
     text-decoration: none;
     color: #000;
     font-size: 28px;
+}
+
+/* ==========================
+   TOPUP PAGE
+========================== */
+
+.topup-page {
+    width: 95%;
+    margin: 100px auto 50px;
+}
+
+/* ==========================
+   CATEGORY
+========================== */
+
+.topup-category-list {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.topup-category-list button {
+    padding: 12px 25px;
+
+    border: 1px solid #d8d8d8;
+    border-radius: 999px;
+
+    background: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.topup-category-list button:hover {
+    border-color: #4f80ff;
+    color: #4f80ff;
+}
+
+.topup-active {
+    color: #4f80ff;
+    border-color: #4f80ff !important;
+}
+
+/* ==========================
+   GRID
+========================== */
+
+.topup-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(320px, 1fr));
+
+    gap: 25px;
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.topup-card {
+    background: white;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    border: 1px solid #e8e8e8;
+
+    transition: .3s;
+}
+
+.topup-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, .12);
+}
+
+/* ==========================
+   IMAGE
+========================== */
+
+.topup-image {
+    position: relative;
+
+    height: 260px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(180deg,
+            #eef3ff,
+            #f6f8ff);
+}
+
+.topup-image img {
+    width: 70%;
+    object-fit: contain;
+}
+
+/* ==========================
+   RIBBON
+========================== */
+
+.topup-ribbon {
+    position: absolute;
+
+    top: 15px;
+    left: -10px;
+
+    background:
+        linear-gradient(135deg,
+            #8ce9ff,
+            #f0b2ff);
+
+    padding: 10px 20px;
+
+    border-radius: 0 20px 20px 0;
+
+    font-weight: 600;
+
+    color: #222;
+}
+
+/* ==========================
+   BONUS
+========================== */
+
+.topup-bonus {
+    position: absolute;
+
+    right: 10px;
+    bottom: 10px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+}
+
+.topup-bonus img {
+    width: 45px;
+}
+
+.topup-bonus span {
+    color: #ff6a00;
+
+    font-size: 28px;
+
+    font-weight: bold;
+}
+
+/* ==========================
+   CONTENT
+========================== */
+
+.topup-content {
+    min-height: 90px;
+
+    padding: 20px;
+
+    text-align: center;
+}
+
+.topup-content h3 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #333;
+}
+
+.topup-old-price {
+    margin-top: 10px;
+
+    color: #999;
+
+    text-decoration: line-through;
+
+    font-size: 18px;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.topup-btn {
+
+    width: calc(100% - 24px);
+
+    height: 60px;
+
+    margin: 0 12px 12px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: #4f80ff;
+
+    color: white;
+
+    font-size: 26px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.topup-btn:hover {
+    background: #3569f0;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px) {
+
+    .topup-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+@media(max-width:600px) {
+
+    .topup-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .topup-content h3 {
+        font-size: 20px;
+    }
+
+    .topup-btn {
+        font-size: 20px;
+    }
 }
